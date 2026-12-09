@@ -684,7 +684,7 @@ def render_about(data):
 
 
 # ---------- app ----------
-st.set_page_config(page_title="SkinSense", page_icon="🧴", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(page_title="SkinSense", page_icon=LOGO_SVG, layout="wide", initial_sidebar_state="collapsed")
 st.html(f"<style>{CSS}</style>")
 
 page = st.query_params.get("halaman")
